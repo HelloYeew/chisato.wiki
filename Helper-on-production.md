@@ -1,4 +1,4 @@
-In chisato we have 3 microservices that we need to maintain and find some issues that's why we use a both external and internal tool for using in monitoring, collect log on error and find some error from the production
+In chisato I have 3 microservices that I need to maintain and find some issues that's why I use a both external and internal tool for using in monitoring, collect log on error and find some error from the production
 
 # Grafana Loki integration
 
